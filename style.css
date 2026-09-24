@@ -1,0 +1,13 @@
+/*
+Theme Name: Event Feed Theme
+Text Domain: event-feed
+*/
+
+@media screen and (min-width: 783px) {
+    .admin-bar #header {
+        top: 32px;
+    }
+    .admin-bar #menu {
+        top: calc(32px + 72px);
+    }
+}

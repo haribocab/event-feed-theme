@@ -1,0 +1,219 @@
+# Copyright (C) 2024 by the contributors
+# This file is distributed under the same license as the WordPress package.
+msgid ""
+msgstr ""
+"Project-Id-Version: WordPress 6.5-alpha-57238\n"
+"Report-Msgid-Bugs-To: https://core.trac.wordpress.org/\n"
+"POT-Creation-Date: 2024-01-03T17:29:24+00:00\n"
+"PO-Revision-Date: 2024-01-04 11:31+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.4.2\n"
+
+#: wp-content/theme/umm-theme
+msgid "Read more"
+msgstr "Mehr dazu"
+
+#: wp-content/theme/umm-theme
+msgid "Nothing Found"
+msgstr "Nichts gefunden"
+
+#: wp-content/theme/umm-theme
+msgid "No matching custom post type found"
+msgstr "Kein passender benutzerdefinierter Beitragstyp gefunden"
+
+
+#: wp-content/theme/umm-theme
+msgid "Main Menu"
+msgstr "Hauptmenü"
+
+#: wp-content/theme/umm-theme
+msgid "Footer Menu"
+msgstr "Fußzeilenmenü"
+
+#: wp-content/theme/umm-theme
+msgid "Event Menu"
+msgstr "Menü Veranstaltung"
+
+
+
+#: wp-content/theme/umm-theme
+msgid "All Posts"
+msgstr "Alle Beiträge"
+
+#: wp-content/theme/umm-theme
+msgid "Edit Post"
+msgstr "Beitrag bearbeiten"
+
+#: wp-content/theme/umm-theme
+msgid "Add New Post"
+msgstr "Neuen Beitrag erstellen"
+
+#: wp-content/theme/umm-theme
+msgid "Search Categories"
+msgstr "Kategorien suchen"
+
+#: wp-content/theme/umm-theme
+msgid "All Categories"
+msgstr "Alle Kategorien"
+
+#: wp-content/theme/umm-theme
+msgid "Parent Category"
+msgstr "Übergeordnete Kategorie"
+
+#: wp-content/theme/umm-theme
+msgid "Parent Category:"
+msgstr "Übergeordnete Kategorie:"
+
+#: wp-content/theme/umm-theme
+msgid "Edit Category"
+msgstr "Kategorie bearbeiten"
+
+#: wp-content/theme/umm-theme
+msgid "Add New Category"
+msgstr "Neue Kategorie erstellen"
+
+#: wp-content/theme/umm-theme
+msgid "New Category Name"
+msgstr "Neue Kategorie Name"
+
+#: wp-content/theme/umm-theme
+msgid "Categories"
+msgstr "Kategorien"
+
+#: wp-content/theme/umm-theme
+msgid "Category"
+msgstr "Kategorie"
+
+
+
+
+#: wp-content/theme/umm-theme
+msgid "Events"
+msgstr "Veranstaltungen"
+
+#: wp-content/theme/umm-theme
+msgid "Event"
+msgstr "Veranstaltung"
+
+#: wp-content/theme/umm-theme
+msgid "Event Categories"
+msgstr "Veranstaltung-Kategorien"
+
+#: wp-content/theme/umm-theme
+msgid "Event Category"
+msgstr "Veranstaltung-Kategorie"
+
+#: wp-content/theme/umm-theme
+msgid "News"
+msgstr "Neues"
+
+#: wp-content/theme/umm-theme
+msgid "Neues Post"
+msgstr "Neues-Beitrag"
+
+#: wp-content/theme/umm-theme
+msgid "News Categories"
+msgstr "Neues-Kategorien"
+
+#: wp-content/theme/umm-theme
+msgid "News Category"
+msgstr "Neues-Kategorie"
+
+#: wp-content/theme/umm-theme
+msgid "Programs"
+msgstr "Programm"
+
+#: wp-content/theme/umm-theme
+msgid "Program"
+msgstr "Programm"
+
+#: wp-content/theme/umm-theme
+msgid "Program Categories"
+msgstr "Programm-Kategorien"
+
+#: wp-content/theme/umm-theme
+msgid "Program Category"
+msgstr "Programm-Kategorie"
+
+
+
+
+
+
+#: wp-content/theme/umm-theme
+msgid "Register now"
+msgstr "jetzt Anmelden"
+
+#: wp-content/theme/umm-theme
+msgid "Dates"
+msgstr "Terminen"
+
+#: wp-content/theme/umm-theme
+msgid "Time"
+msgstr "Uhrzeit"
+
+#: wp-content/theme/umm-theme
+msgid "Place"
+msgstr "Ort"
+
+#: wp-content/theme/umm-theme
+msgid "January"
+msgstr "Januar"
+
+#: wp-content/theme/umm-theme
+msgid "February"
+msgstr "Februar"
+
+#: wp-content/theme/umm-theme
+msgid "March"
+msgstr "März"
+
+#: wp-content/theme/umm-theme
+msgid "April"
+msgstr "April"
+
+#: wp-content/theme/umm-theme
+msgid "May"
+msgstr "Mai"
+
+#: wp-content/theme/umm-theme
+msgid "June"
+msgstr "Juni"
+
+#: wp-content/theme/umm-theme
+msgid "July"
+msgstr "Juli"
+
+#: wp-content/theme/umm-theme
+msgid "August"
+msgstr "August"
+
+#: wp-content/theme/umm-theme
+msgid "September"
+msgstr "September"
+
+#: wp-content/theme/umm-theme
+msgid "October"
+msgstr "Oktober"
+
+#: wp-content/theme/umm-theme
+msgid "November"
+msgstr "November"
+
+#: wp-content/theme/umm-theme
+msgid "December"
+msgstr "Dezember"
+
+#: wp-content/theme/umm-theme
+msgid "newer"
+msgstr "neuere"
+
+#: wp-content/theme/umm-theme
+msgid "older"
+msgstr "ältere"

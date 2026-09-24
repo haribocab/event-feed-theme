@@ -1,0 +1,14 @@
+body {
+  font-family: "Jost", sans-serif;
+}
+
+@media (max-width: 767px) {
+  body.menu-opened {
+    touch-action: none;
+    overflow-y: hidden;
+  }
+
+  body.menu-opened #menu-overlay {
+    display: block;
+  }
+}

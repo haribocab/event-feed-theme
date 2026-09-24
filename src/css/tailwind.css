@@ -1,0 +1,25 @@
+@import "./components/menu.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.btn-primary {
+    @apply inline-block bg-transparent text-indigo-950 font-semibold py-2 px-8 border border-indigo-950 rounded-full transition hover:bg-indigo-100;
+}
+
+.btn-white {
+    @apply inline-block bg-transparent text-white font-semibold py-2 px-8 border border-white rounded-full transition hover:bg-white hover:bg-opacity-10;
+}
+
+#front-page-top {
+    @apply bg-indigo-200;
+}
+
+#header, #footer, #content, #menu {
+    @apply bg-white;
+}
+
+#front-page-content {
+    @apply bg-indigo-950;
+}

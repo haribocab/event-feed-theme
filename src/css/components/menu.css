@@ -1,0 +1,133 @@
+.main-menu a {
+    @apply block px-4 py-2;
+}
+
+.main-menu > .menu-item > a {
+    @apply text-xl;
+}
+
+.main-menu .current-menu-item > a {
+    @apply font-bold;
+}
+
+#menu-btn {
+    @apply relative;
+}
+
+#menu-btn svg {
+    @apply absolute top-0 transition opacity-0;
+}
+
+#menu-btn:not(.open) svg:first-child {
+    @apply opacity-100;
+}
+
+#menu-btn.open svg:last-child {
+    @apply opacity-100;
+}
+
+#mega-menu-top .current-menu-parent > a {
+    @apply font-bold;
+}
+
+#mega-menu {
+    @apply grid grid-cols-[repeat(2,_100vw)] fixed transition;
+}
+
+#mega-menu.expand {
+    @apply translate-x-[-100vw];
+}
+
+#mega-menu-top, #mega-menu-bottom, #regular-menu {
+    @apply overflow-y-auto max-h-[calc(80vh-72px)] py-4;
+}
+
+#mega-menu-top .menu-item-has-children {
+    @apply relative cursor-pointer;
+}
+
+#mega-menu-top .menu-item-has-children::after {
+    @apply block w-6 h-6 absolute right-4 top-2.5 content-[''] bg-no-repeat;
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="24" height="24"><path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" /></svg>');
+}
+
+#mega-menu-top .menu-item-has-children a {
+    @apply pointer-events-none;
+}
+
+#mega-menu-bottom .menu-item {
+    @apply row-start-1 col-start-1 col-end-2 bg-white;
+}
+
+#mega-menu-bottom .category-menu {
+    @apply grid;
+}
+
+#mega-menu-bottom > .main-menu > .menu-item:not(.select) {
+    @apply hidden;
+}
+
+#mega-menu-bottom > .main-menu > .menu-item.select {
+    @apply order-1;
+}
+
+#mega-menu-bottom {
+    @apply flex items-start;
+}
+
+#mega-menu-bottom #back-btn {
+    @apply w-16 h-10 relative
+}
+
+#mega-menu-bottom #back-btn::after {
+    @apply block w-6 h-6 absolute right-2 top-2.5 content-[''] bg-no-repeat;
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="24" height="24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" /></svg>');
+}
+
+#mega-menu-bottom .main-menu {
+    @apply flex-1 grid;
+}
+
+#regular-menu .main-menu {
+    @apply grid md:grid-cols-4 gap-4 mb-4;
+}
+
+.category-menu {
+    @apply flex py-6 snap-x snap-mandatory overflow-x-auto mx-auto;
+}
+
+.category-menu .menu-item {
+    @apply snap-start
+}
+
+.category-menu .menu-item:first-child a {
+    @apply rounded-l-full pl-6 ml-2 border-l;
+}
+
+.category-menu .menu-item:last-child a {
+    @apply rounded-r-full pr-6 mr-2 border-r;
+}
+
+.category-menu .menu-item:not(.current-menu-item) a {
+    @apply hover:bg-indigo-100;
+}
+
+.category-menu .menu-item a {
+    @apply block text-lg transition p-4 relative border-t border-b bg-white border-indigo-950 whitespace-nowrap;
+}
+
+.category-menu .menu-item.current-menu-item a {
+    @apply bg-indigo-950 text-white;
+}
+
+.category-menu .menu-item:not(:has(+ .current-menu-item)):not(:last-child) a::after {
+    @apply block w-[1px] h-7 absolute right-0 top-4 content-[''] bg-indigo-950;
+}
+
+#blog-menu {
+    @apply flex bg-gradient-to-r from-black via-black to-black bg-no-repeat bg-center bg-[length:100%_1px];
+}
+
+#menu-overlay {
+    @apply fixed inset-0 bg-black/20 backdrop-blur-sm dark:bg-slate-900/80 hidden;
+}
